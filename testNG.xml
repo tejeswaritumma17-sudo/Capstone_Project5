@@ -1,0 +1,8 @@
+
+<suite name="WordPress Suite">
+  <test name="WordPress Test">
+      <classes>
+          <class name="com.runner.TestRunner"/>
+      </classes>
+  </test>
+</suite>
